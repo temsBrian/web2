@@ -1,0 +1,77 @@
+body{
+    border:3px dotted black;
+    margin:10px;
+}
+main{
+    border:2px solid black;
+    width: 500px;
+    margin: 20px;
+    padding: 10px;
+}
+h1, p{
+    border: 1px dashed black;
+    padding: 10px;
+}
+h1{
+    margin: 5em 0 0.25em;
+    padding-left: 15px;
+}
+p{
+    margin: 0;
+    padding-left: 15px;
+}
+.p1{
+    width: 450px;
+    min-width: 450px;
+    max-width: 160px;
+    height: 125px;
+    margin-top: .5em;
+    margin-right: 1em;
+    margin-bottom: 2em;
+    margin-left: 1em;
+    margin: 1em;
+    border: thick solid green;
+    border-radius: 20px;
+    background-color: cornflowerblue;
+}
+.p2{
+    width: 85%;
+    margin: 0.1em;
+    border-top: 2px solid black;
+    border-radius:25px 50px;
+    background: blue url(homer.gif);
+    background-repeat: repeat-x;
+}
+.p3{
+    width: auto;
+    margin: 0.5em 1em 2em;
+    padding: 0.1em .5em;
+    border:1px inset;
+    border-right: 1px double blue;
+    box-shadow: 5px 5px 10px gray;
+    background: #808080 url(200.gif) scroll center top;
+}
+ul{
+    margin: 0 0 1em;
+}
+li{
+    font-size: 95%;
+    padding-bottom: .35em;
+}
+section{
+    padding: 20px;
+    width: 160px;
+    border: 5px double blue;
+    color: aqua;
+    font-size: 200%;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px 20px 0 20px;
+    box-shadow: 3px 3px 4px 4px red;
+}
+#eg1{
+    background-image: -webkit-radial-gradient(rgb(115, 175, 31) 30%, red 70%);
+}
+#eg2{
+    background-image: -webkit-linear-gradient(45deg,red 0%, red 33%,white 66%,blue 66%,blue 100%);
+}
