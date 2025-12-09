@@ -1,0 +1,290 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+/* Header */
+header {
+    background-color: #233682;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #E63946;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #233682;
+}
+
+.hero {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+main {
+    margin: 20px auto;
+    width: 85%;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    color: white; /* text color */
+}
+
+.intro {
+    background: linear-gradient(20deg, #233682, #E63946);
+}
+
+
+.highlights {
+    background: linear-gradient(20deg, #E63946, #233682);
+}
+
+.news {
+    background: linear-gradient(20deg, #233682, #E63946);
+}
+
+section h2 {
+    margin-top: 0;
+    color: white;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.highlights ul {
+    list-style: disc;
+    padding-left: 40px;
+}
+.highlights li {
+    margin-bottom: 0.5em;
+}
+
+footer {
+    background-color: #233682;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Program sections */
+.program {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #233682, #E63946); /* blue-red gradient */
+    color: white;
+    overflow: auto; /* clears floats */
+}
+
+/* Floated images */
+.float-left {
+    float: left;
+    width: 250px;
+    height: 260px;
+    margin: 30px 20px 20px 0;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+.float-right {
+    float: right;
+    width: 250px;
+    height: 200px;
+    margin: 30px 0 20px 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Headings inside program sections */
+.program h2 {
+    margin-top: 0;
+    color: white;
+    text-decoration: underline;
+}
+
+/* Student sections */
+.students {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #233682, #E63946); /* blue-red gradient */
+    color: white;
+    overflow: auto;
+}
+
+.students h2 {
+    margin-top: 0;
+    color: white;
+    text-decoration: underline;
+}
+
+/* Computer Science schedule blocks */
+#cs-monday, #cs-tuesday, #cs-wednesday, #cs-thursday, #cs-friday {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #233682, #E63946);
+    color: white;
+}
+
+/* Software Engineering schedule blocks */
+#se-monday, #se-tuesday, #se-wednesday, #se-thursday, #se-friday {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #E63946, #233682);
+    color: white;
+}
+
+/* Headings */
+#cs-monday h3, #cs-tuesday h3, #cs-wednesday h3, #cs-thursday h3, #cs-friday h3,
+#se-monday h3, #se-tuesday h3, #se-wednesday h3, #se-thursday h3, #se-friday h3 {
+    margin-top: 0;
+    text-align: center;
+    color: white;
+}
+
+/* Lists */
+#cs-monday ul, #cs-tuesday ul, #cs-wednesday ul, #cs-thursday ul, #cs-friday ul,
+#se-monday ul, #se-tuesday ul, #se-wednesday ul, #se-thursday ul, #se-friday ul {
+    list-style: none;
+    padding: 0;
+}
+
+#cs-monday li, #cs-tuesday li, #cs-wednesday li, #cs-thursday li, #cs-friday li,
+#se-monday li, #se-tuesday li, #se-wednesday li, #se-thursday li, #se-friday li {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+}
+
+/* Pseudo-classes */
+#cs-monday li:first-child, #cs-tuesday li:first-child, #cs-wednesday li:first-child,
+#cs-thursday li:first-child, #cs-friday li:first-child,
+#se-monday li:first-child, #se-tuesday li:first-child, #se-wednesday li:first-child,
+#se-thursday li:first-child, #se-friday li:first-child {
+    font-weight: bolder
+}
+
+#cs-monday li:hover, #cs-tuesday li:hover, #cs-wednesday li:hover,
+#cs-thursday li:hover, #cs-friday li:hover,
+#se-monday li:hover, #se-tuesday li:hover, #se-wednesday li:hover,
+#se-thursday li:hover, #se-friday li:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+#schedulehd2{
+    text-align: center;
+    color: #233682;
+}
+
+/* Gallery container */
+.gallery {
+    margin: 20px auto;
+}
+
+/* Each item */
+.gallery .item {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: linear-gradient(135deg, #233682, #E63946);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Images */
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 4px solid white;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.gallery img:hover {
+    transform: scale(1.02);
+}
+
+/* Text */
+.gallery p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+/* Contact info section */
+#contact-info {
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #233682, #E63946);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Headings inside contact */
+#contact-info h3 {
+    margin-top: 20px;
+    color: whitesmoke;
+    text-decoration: underline;
+}
+
+/* Lists */
+#contact-info ul {
+    list-style: none;
+    padding-left: 40px;
+}
+
+/* News sections */
+#news1, #news2, #news3, #news4 {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #233682, #E63946);
+    color: white;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Headings inside news */
+#news1 h3, #news2 h3, #news3 h3, #news4 h3 {
+    margin-top: 0;
+    color: whitesmoke;
+    text-decoration: underline;
+}
+
